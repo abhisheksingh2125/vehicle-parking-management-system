@@ -1,0 +1,682 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "testuser",
+      "email": "testuser@example.com",
+      "phone": "9999999990",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "TN 01 AS 1234",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "2",
+      "username": "Priya Menon",
+      "email": "priya@example.com",
+      "phone": "9999999999",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "AP 01 AT 4321",
+          "vehicleType": "4W"
+        },
+        {
+          "vehicleNo": "AP 09 DD 9900",
+          "vehicleType": "2W"
+        },
+        {
+          "vehicleNo": "KA 99 YY 9890",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "3",
+      "username": "Arjun Das",
+      "email": "arjun@example.com",
+      "phone": "9999999992",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "GJ 02 XY 5678",
+          "vehicleType": "2W"
+        },
+        {
+          "vehicleNo": "GJ 01 CC 5566",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "4",
+      "username": "Ram Kumar",
+      "email": "ram@example.com",
+      "phone": "9999999993",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "TN 03 CD 9101",
+          "vehicleType": "4W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "5",
+      "username": "Nisha Iyer",
+      "email": "nisha@example.com",
+      "phone": "9999999994",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "TN 04 UY 0808",
+          "vehicleType": "4W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "6",
+      "username": "Rohit Sharma",
+      "email": "rohit@example.com",
+      "phone": "9999999995",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "KA 05 MN 1122",
+          "vehicleType": "4W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "7",
+      "username": "Aisha Khan",
+      "email": "aisha@example.com",
+      "phone": "9999999996",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "KA 05 MB 2211",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "8",
+      "username": "Vivek Patel",
+      "email": "vivek@example.com",
+      "phone": "9999999997",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "MH 12 AB 3344",
+          "vehicleType": "4W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "9",
+      "username": "Sonal Gupta",
+      "email": "sonal@example.com",
+      "phone": "9999999998",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "MH 12 XY 8899",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "10",
+      "username": "Zubin Mehta",
+      "email": "zubin@example.com",
+      "phone": "9999999999",
+      "role": "CUSTOMER",
+      "vehicles": [
+        {
+          "vehicleNo": "DL 01 BB 7788",
+          "vehicleType": "4W"
+        }
+      ],
+      "password": "hashedpassword123"
+    },
+    {
+      "id": "5934",
+      "username": "c",
+      "email": "testname1@gmail.com",
+      "phone": "0000000000",
+      "vehicles": [
+        {
+          "vehicleNo": "MH 12 XY 8899",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "hashedpassword123",
+      "role": "CUSTOMER"
+    },
+    {
+      "id": "77",
+      "username": "testname",
+      "email": "priya@example.com",
+      "phone": "0000000000",
+      "vehicles": [
+        {
+          "vehicleNo": "AP 01 AT 4321",
+          "vehicleType": "4W"
+        }
+      ],
+      "password": "qwW23$33",
+      "role": "CUSTOMER"
+    },
+    {
+      "id": "829",
+      "username": "newregister",
+      "email": "register@gmail.com",
+      "phone": "9090909009",
+      "vehicles": [
+        {
+          "vehicleNo": "AP YU 89 7887",
+          "vehicleType": "2W"
+        }
+      ],
+      "password": "qwW23$33",
+      "role": "CUSTOMER"
+    }
+  ],
+  "staff": [
+    {
+      "id": "1",
+      "staffName": "Abhishek",
+      "role": "STAFF",
+      "email": "Abhishek@smartspot.com",
+      "phone": "8392749201",
+      "password": "Abhishe",
+      "assignedLotId": 2
+    },
+    {
+      "id": "2",
+      "staffName": "Saumya Singh",
+      "role": "STAFF",
+      "email": "saumya.singh@smartspot.com",
+      "phone": "6302874723",
+      "password": "hashedpassword123",
+      "assignedLotId": 1,
+      "isFirstLogin": true
+    },
+    {
+      "id": "4",
+      "staffName": "Kavitha R",
+      "email": "kavitha@smartspot.com",
+      "phone": "+91-9566623810",
+      "role": "MAINTENANCE",
+      "assignedLotId": 2,
+      "password": "hashedpassword123",
+      "isFirstLogin": true
+    }
+  ],
+  "admins": [
+    {
+      "adminName": "testadmin",
+      "role": "ADMIN",
+      "email": "testadmin@gmail.com",
+      "password": "Changeme@123",
+      "phone": "7777777770",
+      "id": "1"
+    },
+    {
+      "adminName": "Jerin",
+      "role": "ADMIN",
+      "email": "jerinraj@gmail.com",
+      "phone": "7798532876",
+      "password": "Changeme@123",
+      "id": "2"
+    }
+  ],
+  "lots": [
+    {
+      "id": "1",
+      "name": "PVR MALL",
+      "address": "123 Silicon Road, Chennai"
+    },
+    {
+      "id": "2",
+      "name": "Cognizant SEZ",
+      "address": "123 Chill SEZ Road, Chennai"
+    },
+    {
+      "id": "1097",
+      "name": "InfoCompany",
+      "address": "Downtown"
+    }
+  ],
+  "zones": [
+    {
+      "id": "1",
+      "lotId": 1,
+      "code": "A",
+      "name": "Zone A"
+    },
+    {
+      "id": "2",
+      "lotId": 1,
+      "code": "B",
+      "name": "Zone B"
+    },
+    {
+      "id": "3",
+      "lotId": 1,
+      "code": "C",
+      "name": "Zone C"
+    },
+    {
+      "id": "4",
+      "lotId": 2,
+      "code": "D",
+      "name": "Zone D"
+    },
+    {
+      "id": "5",
+      "lotId": 2,
+      "code": "E",
+      "name": "Zone E"
+    },
+    {
+      "id": "6",
+      "lotId": 2,
+      "code": "F",
+      "name": "Zone F"
+    },
+    {
+      "id": "213",
+      "lotId": "1097",
+      "zoneCode": "RQ",
+      "zoneName": "Risq",
+      "twoW": 2,
+      "fourW": 4
+    }
+  ],
+  "slots": [
+    {
+      "id": "2",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-2",
+      "type": "2W",
+      "state": "OCCUPIED"
+    },
+    {
+      "id": "3",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-3",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "4",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-4",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "9",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-9",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "10",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-10",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "101",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-101",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "102",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-102",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "103",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-103",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "104",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-104",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "105",
+      "lotId": 1,
+      "zoneId": 1,
+      "code": "A-2W-15",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "1285",
+      "lotId": "2",
+      "zoneId": "4",
+      "code": "2W-1",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "797",
+      "lotId": "2",
+      "zoneId": "4",
+      "code": "4W-2",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "3718",
+      "lotId": "1097",
+      "zoneId": "213",
+      "code": "2W-1",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "9804",
+      "lotId": "1097",
+      "zoneId": "213",
+      "code": "4W-3",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "3735",
+      "lotId": "1097",
+      "zoneId": "213",
+      "code": "2W-2",
+      "type": "2W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "1318",
+      "lotId": "1097",
+      "zoneId": "213",
+      "code": "4W-4",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "8277",
+      "lotId": "1097",
+      "zoneId": "213",
+      "code": "4W-2",
+      "type": "4W",
+      "state": "AVAILABLE"
+    },
+    {
+      "id": "9030",
+      "lotId": "1097",
+      "zoneId": "213",
+      "code": "4W-1",
+      "type": "4W",
+      "state": "AVAILABLE"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "4544",
+      "lotId": 1,
+      "zoneId": 1,
+      "slotId": 15,
+      "userId": "377",
+      "vehicleNo": "AP UU 99 8989",
+      "vehicleType": "4W",
+      "startTime": "2025-09-24T12:09",
+      "endTime": "2025-09-24T13:09",
+      "amount": "70",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "2675",
+      "lotId": 1,
+      "zoneId": 1,
+      "slotId": 10,
+      "userId": "829",
+      "vehicleNo": "AP YU 89 7887",
+      "vehicleType": "2W",
+      "startTime": "2025-09-24T08:48:34.436Z",
+      "endTime": "2025-09-24T08:48:44.432Z",
+      "amount": "50",
+      "status": "EXITED",
+      "parked": true,
+      "vehicleLogId": "4ef7"
+    },
+    {
+      "id": "4226",
+      "lotId": 2,
+      "zoneId": 4,
+      "slotId": 2,
+      "userId": "8",
+      "vehicleNo": "MH 12 AB 3344",
+      "vehicleType": "4W",
+      "startTime": "2025-09-24T15:19",
+      "endTime": "2025-09-24T16:19",
+      "amount": "50",
+      "status": "CANCELLED"
+    }
+  ],
+  "vehicle_logs": [
+    {
+      "id": "296b",
+      "lotId": {
+        "id": 1
+      },
+      "zoneId": {
+        "id": 1
+      },
+      "slotId": {
+        "id": 104
+      },
+      "staffId": null,
+      "userId": {
+        "id": 2
+      },
+      "vehicleId": 0,
+      "vehicleNo": "AP 01 AT 4321",
+      "entryTime": "2025-09-19T05:32:52.819Z",
+      "exitTime": "2025-09-19T05:32:58.868Z",
+      "status": "EXITED",
+      "reservationId": {
+        "id": 5518
+      },
+      "vehicleNumber": "AP 01 AT 4321"
+    },
+    {
+      "id": "0639",
+      "lotId": {
+        "id": 1
+      },
+      "zoneId": {
+        "id": 1
+      },
+      "slotId": {
+        "id": 2
+      },
+      "staffId": null,
+      "userId": {
+        "id": 2
+      },
+      "vehicleId": 0,
+      "vehicleNo": "AP 09 DD 9900",
+      "entryTime": "2025-09-19T09:15:46.175Z",
+      "exitTime": "2025-09-19T09:16:12.169Z",
+      "status": "EXITED",
+      "reservationId": {
+        "id": 9386
+      },
+      "vehicleNumber": "AP 09 DD 9900"
+    },
+    {
+      "id": "6803",
+      "lotId": {
+        "id": 1
+      },
+      "zoneId": {
+        "id": 1
+      },
+      "slotId": {
+        "id": 2
+      },
+      "staffId": null,
+      "userId": {
+        "id": 2
+      },
+      "vehicleId": 0,
+      "vehicleNo": "AP 09 DD 9900",
+      "entryTime": "2025-09-19T16:10:42.589Z",
+      "exitTime": null,
+      "status": "OPEN",
+      "reservationId": {
+        "id": 9386
+      },
+      "vehicleNumber": "AP 09 DD 9900"
+    },
+    {
+      "id": "4ef7",
+      "lotId": {
+        "id": 1
+      },
+      "zoneId": {
+        "id": 1
+      },
+      "slotId": {
+        "id": 10
+      },
+      "staffId": null,
+      "userId": {
+        "id": 829
+      },
+      "vehicleId": 0,
+      "vehicleNo": "AP YU 89 7887",
+      "entryTime": "2025-09-24T08:48:34.436Z",
+      "exitTime": "2025-09-24T08:48:44.432Z",
+      "status": "EXITED",
+      "reservationId": {
+        "id": 2675
+      },
+      "vehicleNumber": "AP YU 89 7887"
+    },
+    {
+      "id": "bfbf",
+      "lotId": {
+        "id": 1
+      },
+      "zoneId": {
+        "id": 1
+      },
+      "slotId": {
+        "id": 101
+      },
+      "staffId": null,
+      "userId": {
+        "id": 8
+      },
+      "vehicleId": 0,
+      "vehicleNo": "MH 12 AB 3344",
+      "entryTime": "2025-09-24T09:53:28.815Z",
+      "exitTime": "2025-09-24T09:53:43.836Z",
+      "status": "EXITED",
+      "reservationId": {
+        "id": 1145
+      },
+      "vehicleNumber": "MH 12 AB 3344"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "786e",
+      "vehicleLogId": "d2cf",
+      "amount": 50,
+      "userId": 829,
+      "reservationId": 2934,
+      "paymentMethod": "CASH",
+      "receiptNo": "CASH-1758701434350",
+      "status": "unpaid",
+      "timestamp": "2025-09-24T08:10:34.301Z",
+      "showPaymentOptions": true
+    },
+    {
+      "id": "7211",
+      "vehicleLogId": "4ef7",
+      "amount": 50,
+      "userId": 829,
+      "reservationId": 2675,
+      "paymentMethod": "CASH",
+      "receiptNo": "CASH-1758703724477",
+      "status": "paid",
+      "timestamp": "2025-09-24T08:48:44.432Z",
+      "showPaymentOptions": false
+    },
+    {
+      "id": "99f1",
+      "vehicleLogId": "bfbf",
+      "amount": 50,
+      "userId": 8,
+      "reservationId": 1145,
+      "paymentMethod": "CASH",
+      "receiptNo": "CASH-1758707623878",
+      "status": "paid",
+      "timestamp": "2025-09-24T09:53:43.836Z",
+      "showPaymentOptions": false
+    }
+  ],
+  "tariff_plans": [
+    {
+      "id": "1",
+      "vehicleType": "2W",
+      "baseFee": 10,
+      "hourlyFee": 15,
+      "graceMinutes": 10,
+      "rounding": "UP"
+    },
+    {
+      "id": "2",
+      "vehicleType": "4W",
+      "baseFee": 30,
+      "hourlyFee": 40,
+      "graceMinutes": 10,
+      "rounding": "UP"
+    }
+  ]
+}
